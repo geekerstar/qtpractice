@@ -9,6 +9,13 @@ class Me : public QObject
 public:
     explicit Me(QObject *parent = nullptr);
 
+    // 槽函数
+
+public slots:
+    // 槽函数
+    void eat();
+    void eat(QString msg);
+
 signals:
 
 };

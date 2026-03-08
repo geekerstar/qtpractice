@@ -16,14 +16,30 @@ DEFINES += QT_DEPRECATED_WARNINGS
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
+    geekdialog.cpp \
+    girlfriend.cpp \
     main.cpp \
-    geekwindow.cpp
+    geekwindow.cpp \
+    me.cpp \
+    subwindow.cpp \
+    testdialog.cpp \
+    testwidget.cpp
 
 HEADERS += \
-    geekwindow.h
+    geekdialog.h \
+    geekwindow.h \
+    girlfriend.h \
+    me.h \
+    subwindow.h \
+    testdialog.h \
+    testwidget.h
 
 FORMS += \
-    geekwindow.ui
+    geekdialog.ui \
+    geekwindow.ui \
+    subwindow.ui \
+    testdialog.ui \
+    testwidget.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

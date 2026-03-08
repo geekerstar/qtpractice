@@ -1,5 +1,6 @@
 #include "subwindow.h"
 #include "ui_subwindow.h"
+#include <QDebug>
 
 SubWindow::SubWindow(QWidget *parent) :
     QDialog(parent),
@@ -10,5 +11,7 @@ SubWindow::SubWindow(QWidget *parent) :
 
 SubWindow::~SubWindow()
 {
+
+   qDebug() << "我是subwindow，我被析构了";
     delete ui;
 }

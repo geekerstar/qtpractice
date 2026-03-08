@@ -11,6 +11,9 @@ public:
 
 signals:
 
+    void hungry();
+
+     void hungry(QString msg);
 };
 
 #endif // GIRLFRIEND_H
